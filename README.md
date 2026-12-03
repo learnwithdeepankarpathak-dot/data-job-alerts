@@ -6,9 +6,9 @@ Always apply only on the official website. Never pay anyone to apply for a job.
 
 ## 30-Day Data Analyst Challenge
 
-[![Start the 30-Day Data Analyst Challenge](challenge-banner.png)](https://wa.me/919079622142)
+[![Start the 30-Day Data Analyst Challenge](challenge-banner.png)](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20want%20to%20learn%20Data%20Analytics%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)
 
-**[Tap here to start the challenge on WhatsApp](https://wa.me/919079622142)**
+**[Tap here to start the challenge on WhatsApp](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20want%20to%20learn%20Data%20Analytics%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
 
 Learn SQL Server and Power BI from zero, build resume projects and prepare for data analyst interviews. Self-paced, lifetime access. ₹1499 (~~₹4999~~).
 

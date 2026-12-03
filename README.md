@@ -20,7 +20,7 @@ Shared daily on Instagram [@datawithdeepankar](https://www.instagram.com/datawit
 
 Learn SQL Server and Power BI from zero · Build resume projects · Prepare for data analyst interviews
 
-Self-paced · Lifetime access · **₹1499** ~~₹4999~~
+Self-paced · Lifetime access
 
 </div>
 

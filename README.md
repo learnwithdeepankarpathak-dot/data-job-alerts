@@ -4,6 +4,14 @@ Free, verified guides for data analyst and data job openings shared on Instagram
 
 Always apply only on the official website. Never pay anyone to apply for a job.
 
+## 30-Day Data Analyst Challenge
+
+[![Start the 30-Day Data Analyst Challenge](challenge-banner.png)](https://wa.me/919079622142)
+
+**[Tap here to start the challenge on WhatsApp](https://wa.me/919079622142)**
+
+Learn SQL Server and Power BI from zero, build resume projects and prepare for data analyst interviews. Self-paced, lifetime access. ₹1499 (~~₹4999~~).
+
 ## Current alerts
 
 | Date shared | Opening | Last date | Guide |

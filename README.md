@@ -30,6 +30,7 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| WeIntern Pvt Ltd | Data Analyst Intern | Remote (Pune company) | ₹1,06,000–3,20,000 / year (as listed) | Not listed | [Open PDF](2026-12-04_WeIntern_Data_Analyst_Intern_How_to_Apply.pdf) |
 | SphinxHire | Data Analyst College Intern | Remote (India) | ₹25,000–27,500 / month | 15 Dec 2026 | [Open PDF](2026-12-03_SphinxHire_Data_Analyst_Opportunities.pdf) |
 | SphinxHire | Data Analyst (Fresher) | Hyderabad, office | ₹8 LPA | Not listed | [Open PDF](2026-12-03_SphinxHire_Data_Analyst_Opportunities.pdf) |
 | MyGov, Government of India | Data Analyst (contract) | Delhi | Not listed | 9 Dec 2026 | [Open PDF](2026-12-02_MyGov_Data_Analyst_How_to_Apply.pdf) |
@@ -37,6 +38,13 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### WeIntern: Data Analyst Intern
+*Shared 4 Dec 2026 · Private company, Pune*
+
+| Who can apply | How to find it | Official job page |
+|---|---|---|
+| Freshers and final-year students | Google "WeIntern data analyst intern indeed" | [WeIntern jobs on Indeed](https://in.indeed.com/cmp/Weintern/jobs) |
 
 ### SphinxHire: Data Analyst roles
 *Shared 3 Dec 2026 · Private company*

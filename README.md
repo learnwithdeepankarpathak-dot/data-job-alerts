@@ -30,6 +30,19 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| MyGov (Government of India) | Data Analyst | Delhi | Not listed | 9 Dec 2026 | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Labcorp | Associate Data Analyst | Bengaluru | Not listed | 7 Dec 2026 (listing) | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Labcorp | Intern – Associate Data Analyst | Bengaluru | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Sanofi | RWE Data Analyst | Hyderabad | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Genpact | Data Analyst 5B | Noida | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Innovaccer | Data Analyst | Noida | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Paytm | Data Analyst – Finance | Bengaluru | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Tata Consultancy Services | Power BI Reporting Analyst / Data Analyst | Chennai | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Vodafone (VOIS) | Data Analyst – Power BI | Pune | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Citi | Reference Data Analyst | Gurugram | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| HSBC | Data Analyst | Bengaluru | Not listed | 7 Dec 2026 | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| Wipro | Data Analyst L2 | Bengaluru | Not listed | 30 Dec 2026 | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
+| EY | Client Technology – Analytics and Reporting | Bengaluru | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
 | WeIntern Pvt Ltd | Data Analyst Intern | Remote (Pune company) | ₹1,06,000–3,20,000 / year (as listed) | Not listed | [Open PDF](2026-12-04_WeIntern_Data_Analyst_Intern_How_to_Apply.pdf) |
 | SphinxHire | Data Analyst College Intern | Remote (India) | ₹25,000–27,500 / month | 15 Dec 2026 | [Open PDF](2026-12-03_SphinxHire_Data_Analyst_Opportunities.pdf) |
 | SphinxHire | Data Analyst (Fresher) | Hyderabad, office | ₹8 LPA | Not listed | [Open PDF](2026-12-03_SphinxHire_Data_Analyst_Opportunities.pdf) |
@@ -39,12 +52,32 @@ Self-paced · Lifetime access
 
 ## Opening details
 
+### India Data Analyst Job Updates (13 openings)
+*Shared 5 Dec 2026 · Private companies and Government of India*
+
+| Company | Role | Official job page |
+|---|---|---|
+| MyGov (Government of India) | Data Analyst | [Apply here](https://forms.gle/ShkxUBJjjhaBVpuj6) |
+| Labcorp | Associate Data Analyst | [Apply here](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Bengaluru-India/Associate-Data-Analyst_2639839) |
+| Labcorp | Intern – Associate Data Analyst | [Apply here](https://labcorp.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244/apply) |
+| Sanofi | RWE Data Analyst | [Apply here](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/Hyderabad/RWE-Data-Analyst_R2880196) |
+| Genpact | Data Analyst 5B | [Apply here](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Data-Analyst-5B_JR10016343) |
+| Innovaccer | Data Analyst | [Apply here](https://apply.workable.com/innovaccer-analytics/j/1630D704D0/) |
+| Paytm | Data Analyst – Finance | [Apply here](https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8/apply) |
+| Tata Consultancy Services | Power BI Reporting Analyst / Data Analyst | [Apply here](https://ibegin.tcsapps.com/candidate/next/en-IN/jobs/441030J) |
+| Vodafone (VOIS) | Data Analyst – Power BI | [Apply here](https://vodafone.eightfold.ai/careers/job/563018698425275?domain=vodafone.com) |
+| Citi | Reference Data Analyst | [Apply here](https://citi.wd5.myworkdayjobs.com/2/job/Gurugram-Haryana-India/Reference-Data-Analyst--Static-Set-Up-_261008783-1) |
+| HSBC | Data Analyst | [Apply here](https://in.indeed.com/viewjob?jk=a5610ccbd9fecbf8) |
+| Wipro | Data Analyst L2 | [Apply here](https://careers.wipro.com/job/DATA-ANALYST-L2/216409-en_US) |
+| EY | Client Technology – Analytics and Reporting | [Apply here](https://careers.ey.com/ey/job/Bengaluru-Client-Technology-Analytics-and-Reporting-Customer-Success-KA-560016/1462070433/) |
+
 ### WeIntern: Data Analyst Intern
 *Shared 4 Dec 2026 · Private company, Pune*
 
 | Who can apply | How to find it | Official job page |
 |---|---|---|
 | Freshers and final-year students | Google "WeIntern data analyst intern indeed" | [WeIntern jobs on Indeed](https://in.indeed.com/cmp/Weintern/jobs) |
+
 
 ### SphinxHire: Data Analyst roles
 *Shared 3 Dec 2026 · Private company*

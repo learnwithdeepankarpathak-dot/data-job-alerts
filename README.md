@@ -30,6 +30,11 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| OpalCode | Business Analytics Intern (part-time) | Work from home | ₹15,000–27,000 / month | 4 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
+| Codeatrix | Data Analytics Intern | Work from home | ₹20,000–27,000 / month | 1 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
+| Nexaora | Data Analytics Intern | Work from home | ₹22,000–25,500 / month | 26 Dec 2026 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
+| Evolvra | Data Analytics Intern | Work from home | ₹10,000–21,000 / month | 5 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
+| EvoNexis | Data Analytics Intern | Work from home | ₹17,000–29,000 / month | 28 Dec 2026 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
 | MyGov (Government of India) | Data Analyst | Delhi | Not listed | 9 Dec 2026 | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
 | Labcorp | Associate Data Analyst | Bengaluru | Not listed | 7 Dec 2026 (listing) | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
 | Labcorp | Intern – Associate Data Analyst | Bengaluru | Not listed | Not stated | [Open PDF](2026-12-05_India_Data_Analyst_Job_Updates.pdf) |
@@ -51,6 +56,17 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### Data Analytics Internships (5 openings)
+*Shared 6 Dec 2026 · Work from home · Paid · 2–3 months*
+
+| Company | Internship | Official listing |
+|---|---|---|
+| OpalCode | Business Analytics Intern (part-time) | [Apply on Internshala](https://internshala.com/internship/detail/work-from-home-part-time-business-analytics-internship-at-opalcode1796446059) |
+| Codeatrix | Data Analytics Intern | [Apply on Internshala](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-codeatrix1796195310) |
+| Nexaora | Data Analytics Intern | [Apply on Internshala](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-nexaora1795698877) |
+| Evolvra | Data Analytics Intern | [Apply on Internshala](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-evolvra1796534239) |
+| EvoNexis | Data Analytics Intern | [Apply on Internshala](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-evonexis1795841109) |
 
 ### India Data Analyst Job Updates (13 openings)
 *Shared 5 Dec 2026 · Private companies and Government of India*

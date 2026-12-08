@@ -30,6 +30,8 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Labcorp | Intern – Associate Data Analyst (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
+| Labcorp | Intern – Data Programming (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
 | OpalCode | Business Analytics Intern (part-time) | Work from home | ₹15,000–27,000 / month | 4 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
 | Codeatrix | Data Analytics Intern | Work from home | ₹20,000–27,000 / month | 1 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
 | Nexaora | Data Analytics Intern | Work from home | ₹22,000–25,500 / month | 26 Dec 2026 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
@@ -56,6 +58,14 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### Labcorp Paid Data Internship 2027 (2 openings)
+*Shared 8 Dec 2026 · Bengaluru · Paid · 6 months full-time, 15 Feb – 13 Aug 2027*
+
+| Internship | Team | Official job page |
+|---|---|---|
+| Intern – Associate Data Analyst | Data Analytics and Services | [Apply on Labcorp careers](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Intern---Associate-Data-Analyst_2638244) |
+| Intern – Data Programming | Data Management | [Apply on Labcorp careers](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Intern---Data-Programming_2637605) |
 
 ### Data Analytics Internships (5 openings)
 *Shared 6 Dec 2026 · Work from home · Paid · 2–3 months*

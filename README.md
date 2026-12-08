@@ -30,6 +30,14 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Labcorp | Intern – Associate Data Analyst | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| Credit91 | Data Analyst Intern | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| S&P Global | Data Analyst | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| PwC India | R&R – Data Analyst, Banking Operations (Associate) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| Novartis | Specialist DDIT APD AI Developer | Hyderabad | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| EXL Service | Lead AWS Fabric Data Engineer | India | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| Merck India | Data Scientist | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
+| Deloitte India | Data Engineer – Manager | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
 | Ascendion | Data Analyst (2–5 years) | Bengaluru, work from office | Not listed | 30 Jan 2027 | [Open PDF](2026-12-08_Ascendion_Data_Analyst_Bengaluru.pdf) |
 | Labcorp | Intern – Associate Data Analyst (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
 | Labcorp | Intern – Data Programming (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
@@ -59,6 +67,20 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### India Data & AI Job Updates (8 openings)
+*Shared 8 Dec 2026 · Data Analyst, Data Science, Data Engineering and AI roles across India*
+
+| Company | Role | Job page |
+|---|---|---|
+| Labcorp | Intern – Associate Data Analyst | [View listing](https://www.nextknock.in/jobs/intern-associate-data-analyst-labcorp-bengaluru-60320125) |
+| Credit91 | Data Analyst Intern | [View listing](https://www.nextknock.in/jobs/data-analyst-intern-credit91-gurugram-fa1b2f0e) |
+| S&P Global | Data Analyst | [View listing](https://www.nextknock.in/jobs/data-analyst-s-and-p-global-bengaluru-68650195) |
+| PwC India | R&R – Data Analyst, Banking Operations (Associate) | [Apply here](https://www.companyjobsindia.com/jobs/60dac928-d7c9-4e27-87d6-4bb8549e9ee5/outbound) |
+| Novartis | Specialist DDIT APD AI Developer | [Apply here](https://www.novartis.com/in-en/careers/career-search/job/details/req-10093386-specialist-ddit-apd-ai-developer) |
+| EXL Service | Lead AWS Fabric Data Engineer | [Find on Company Jobs India](https://www.companyjobsindia.com/analytics-data-jobs) |
+| Merck India | Data Scientist | [Find on Company Jobs India](https://www.companyjobsindia.com/analytics-data-jobs) |
+| Deloitte India | Data Engineer – Manager | [Find on Company Jobs India](https://www.companyjobsindia.com/analytics-data-jobs) |
 
 ### Ascendion: Data Analyst
 *Shared 8 Dec 2026 · Bengaluru, work from office · 2–5 years' experience*

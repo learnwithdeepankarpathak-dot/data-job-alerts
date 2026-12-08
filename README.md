@@ -30,6 +30,7 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Ascendion | Data Analyst (2–5 years) | Bengaluru, work from office | Not listed | 30 Jan 2027 | [Open PDF](2026-12-08_Ascendion_Data_Analyst_Bengaluru.pdf) |
 | Labcorp | Intern – Associate Data Analyst (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
 | Labcorp | Intern – Data Programming (paid, 6 months) | Bengaluru | Paid (amount not listed) | Not stated, apply early | [Open PDF](2026-12-08_Labcorp_Paid_Data_Internship_2027.pdf) |
 | OpalCode | Business Analytics Intern (part-time) | Work from home | ₹15,000–27,000 / month | 4 Jan 2027 | [Open PDF](2026-12-06_Data_Analytics_Internships_India.pdf) |
@@ -58,6 +59,13 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### Ascendion: Data Analyst
+*Shared 8 Dec 2026 · Bengaluru, work from office · 2–5 years' experience*
+
+| Role | Who can apply | Official job page |
+|---|---|---|
+| Data Analyst | 2–5 years in data analytics (SQL, Excel, Power BI or Tableau, Python) | [Apply on Ascendion careers](https://jobs.ascendion.com/careers/job/1970324837625233) |
 
 ### Labcorp Paid Data Internship 2027 (2 openings)
 *Shared 8 Dec 2026 · Bengaluru · Paid · 6 months full-time, 15 Feb – 13 Aug 2027*

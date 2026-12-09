@@ -30,6 +30,7 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Cognizant | Analyst Trainee – Service Desk (Digital Workplace), freshers | PAN India | Not disclosed | 31 Dec 2026 (recheck on Superset) | [Open PDF](2026-12-09_Cognizant_Service_Desk_How_to_Apply.pdf) |
 | Labcorp | Intern – Associate Data Analyst | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
 | Credit91 | Data Analyst Intern | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
 | S&P Global | Data Analyst | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
@@ -67,6 +68,15 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### Cognizant: Service Desk freshers (mass hiring)
+*Shared 9 Dec 2026 · PAN India, shift-based · 3-year UG degrees, 2024 / 2025 / 2026 batch*
+
+| Role | Who can apply | Official links |
+|---|---|---|
+| Analyst Trainee, Digital Workplace Practice (Service Desk) | 3-year UG (BCA, BSc, BA, BCom, BBA, B.Voc, BMS) with 50%+ in 10th, 12th, Diploma and UG. B.E / B.Tech not eligible | [Cognizant hiring page](https://app.joinsuperset.com/company/cognizant/AT-UG3-2026.html) · [Apply on Superset](https://app.joinsuperset.com/join/#/signup/student/jobprofiles/a8af19f3-444e-43bd-8828-e8656f637a17) |
+
+Cognizant charges no fee at any stage. Check the last date on the Superset page before applying.
 
 ### India Data & AI Job Updates (8 openings)
 *Shared 8 Dec 2026 · Data Analyst, Data Science, Data Engineering and AI roles across India*

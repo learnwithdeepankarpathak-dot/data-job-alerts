@@ -30,6 +30,10 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| FE fundinfo | Data Analyst Apprentice (11-month contract), freshers | Chennai, on-site | Not disclosed | Not stated, apply early | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
+| IQVIA | Global Data Analyst 1 | Kochi, on-site | Not disclosed | 10 Dec 2026 (verify now) | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
+| ThinkNovaa Pvt. Ltd. | Data Analyst Intern (3 months) | Remote (India) | Up to ₹10,000 / month (performance-based) | Not stated, apply early | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
+| TalentConnect | Data Analyst Intern (3 months) | India, on-site | Up to ₹25,000 / month (performance-based) | Not stated, apply early | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
 | Cognizant | Analyst Trainee – Service Desk (Digital Workplace), freshers | PAN India | Not disclosed | 31 Dec 2026 (recheck on Superset) | [Open PDF](2026-12-09_Cognizant_Service_Desk_How_to_Apply.pdf) |
 | Labcorp | Intern – Associate Data Analyst | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
 | Credit91 | Data Analyst Intern | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-08_India_Data_AI_Job_Updates.pdf) |
@@ -68,6 +72,20 @@ Self-paced · Lifetime access
 ---
 
 ## Opening details
+
+### Data Analyst Fresher Jobs in India (4 openings)
+*Shared 9 Dec 2026 · Fresher & entry-level · Internships, apprenticeship and full-time*
+
+**[View PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf)** · full details, skills and an application checklist
+
+| Company | Role | Location | Apply here |
+|---|---|---|---|
+| FE fundinfo | Data Analyst Apprentice (11-month contract) | Chennai | [Apply on LinkedIn](https://in.linkedin.com/jobs/view/data-analyst-apprentice-11-months-contract-at-fe-fundinfo-4500251590) |
+| IQVIA | Global Data Analyst 1 | Kochi | [Apply on IQVIA careers](https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Kochi-India/Global-data-analyst-1_R1572439) |
+| ThinkNovaa Pvt. Ltd. | Data Analyst Intern | Remote | [Apply on LinkedIn](https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-pvt-ltd-4495387087) |
+| TalentConnect | Data Analyst Intern | India | [Apply on LinkedIn](https://in.linkedin.com/jobs/view/data-analyst-at-talentconnect-4499226412) |
+
+IQVIA's listing shows a 10 Dec 2026 deadline, so apply quickly. ThinkNovaa and TalentConnect are smaller companies: verify the company and stipend before sharing any documents.
 
 ### Cognizant: Service Desk freshers (mass hiring)
 *Shared 9 Dec 2026 · PAN India, shift-based · 3-year UG degrees, 2024 / 2025 / 2026 batch*

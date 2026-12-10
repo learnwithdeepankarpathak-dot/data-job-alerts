@@ -28,8 +28,29 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+**11 Dec 2026 · India Data Analyst Hiring Tracker: 38 openings (internships, entry-level and experienced)**, every role with an Apply or Find role button: [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf)
+
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Labcorp | Data Analyst Intern (Internship) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Milliman India | Healthcare Data Analyst Intern (Internship) | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Rolls-Royce | Data Analytics Intern (Internship) | Pune | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Dun & Bradstreet India | Data Intern (Data Operations) (Internship) | Hyderabad | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| ByteDance | Data Analyst Intern (Internship) | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Labcorp | Data Programming Intern (Internship) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Seagate Technology | Data Engineering Intern (Internship) | Pune | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Arthrex | Data Engineer Intern (Internship) | Pune (Hybrid) | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Equifax India | Data Scientist Trainee (Internship) | Mumbai region | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| PwC Acceleration Center India | Data Analysis, SQL + Core Domain Data Skills, Associate 2 (Entry-level) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| BNP Paribas | Data Analyst (Entry-level) | Mumbai | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| IQVIA | Global Data Analyst 1 (Entry-level) | Kochi (Hybrid) | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Citi | Data Analyst (Entry-level) | Gurugram (Hybrid) | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Times Internet | Data Analyst (Entry-level) | New Delhi | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| TIAA | Internal Audit Data Analyst (Entry-level) | Mumbai region | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Beco | Data Analyst (Entry-level) | Mumbai region | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| Novartis India | Data Analyst, MMF Insights & Operational Excellence (Entry-level) | Hyderabad | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| JPMorganChase | Analytics Solutions Associate (Entry-level) | Mumbai | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
+| General Mills | Analyst, Advanced Analytics (GIC SC Analytics) (Entry-level) | Mumbai region | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
 | FE fundinfo | Data Analyst Apprentice (11-month contract), freshers | Chennai, on-site | Not disclosed | Not stated, apply early | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
 | IQVIA | Global Data Analyst 1 | Kochi, on-site | Not disclosed | 10 Dec 2026 (verify now) | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |
 | ThinkNovaa Pvt. Ltd. | Data Analyst Intern (3 months) | Remote (India) | Up to ₹10,000 / month (performance-based) | Not stated, apply early | [Open PDF](2026-12-09_Data_Analyst_Fresher_Jobs_India.pdf) |

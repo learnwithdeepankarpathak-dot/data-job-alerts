@@ -32,6 +32,9 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Dexterz Technology | Data Analyst Intern (freshers up to 1 year) | Remote | Not listed | Not stated, apply early | [Open PDF](2026-12-12_Remote_Data_Analyst_Jobs_India.pdf) |
+| Finideas | Research Analyst, Coding & Data Analysis (0–2 years) | Remote / Surat | Not listed | Open until filled | [Open PDF](2026-12-12_Remote_Data_Analyst_Jobs_India.pdf) |
+| Multiple employers | Remote fresher Data Analyst roles (0–1 years) | Remote | Varies | Varies | [Open PDF](2026-12-12_Remote_Data_Analyst_Jobs_India.pdf) |
 | Wipro | Data Analyst, Non-Voice (3+ years; page also says 5–8) | Hyderabad, hybrid | Not disclosed | Not stated, apply early | [Open PDF](2026-12-12_Wipro_HCLTech_Data_Jobs_How_to_Apply.pdf) |
 | HCLTech | Power BI role, listed as "Campus-Beginner" | Noida | Not disclosed | Not stated, apply early | [Open PDF](2026-12-12_Wipro_HCLTech_Data_Jobs_How_to_Apply.pdf) |
 | Labcorp | Data Analyst Intern (Internship) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |

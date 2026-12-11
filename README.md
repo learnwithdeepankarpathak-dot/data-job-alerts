@@ -32,6 +32,8 @@ Self-paced · Lifetime access
 
 | Company | Role | Location | Pay | Apply by | Guide |
 |---|---|---|---|---|---|
+| Wipro | Data Analyst, Non-Voice (3+ years; page also says 5–8) | Hyderabad, hybrid | Not disclosed | Not stated, apply early | [Open PDF](2026-12-12_Wipro_HCLTech_Data_Jobs_How_to_Apply.pdf) |
+| HCLTech | Power BI role, listed as "Campus-Beginner" | Noida | Not disclosed | Not stated, apply early | [Open PDF](2026-12-12_Wipro_HCLTech_Data_Jobs_How_to_Apply.pdf) |
 | Labcorp | Data Analyst Intern (Internship) | Bengaluru | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
 | Milliman India | Healthcare Data Analyst Intern (Internship) | Gurugram | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |
 | Rolls-Royce | Data Analytics Intern (Internship) | Pune | Not listed | Not stated, apply early | [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf) |

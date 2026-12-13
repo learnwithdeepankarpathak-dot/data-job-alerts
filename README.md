@@ -28,6 +28,19 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+**14 Dec 2026 · India Data Analyst Jobs: 8 openings (3 remote, 5 office or hybrid)**, every role with a direct Apply link: [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf)
+
+| Company | Role | Location | Pay | Apply by | Apply | Guide |
+|---|---|---|---|---|---|---|
+| Photon Interactive | Data Analyst, Offshore (3+ years) | Remote, India | Not disclosed | 7 Feb 2027 | [Apply](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/data-analyst-offshore) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| Motive | Data Analyst II (3–4+ years) | Remote, APAC (India included) | Not disclosed | 5 Jan 2027 | [Apply](https://jobicy.com/jobs/167731-data-analyst-ii) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| HighLevel | Sr. GTM Insights Analyst (5+ years) | Remote, India | Not disclosed | Not stated, apply early | [Apply](https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| American Express | Analyst, Data Analytics | Gurugram, hybrid | Not disclosed | **Today, 14 Dec, 6:30 PM IST** | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017097/?keyword=Data+Science&location=India&locationId=300000000228786&locationLevel=country&mode=location) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| Labcorp | Associate Data Analyst (1+ year clinical research) | Bengaluru, on-site | Not disclosed | 10 Feb 2027 | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Associate-Data-Analyst_2643075) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| EY | Data Analyst, Data Modelling & BI (mid-level) | Bengaluru | Not disclosed | Not stated, apply early | [Apply](https://careers.ey.com/ey/job/Bengaluru-Data-Analyst-Data-Modelling-and-BI-KA-560048/1402869133/) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| Airbus | Advanced Data Analyst, Configuration Management | Bengaluru, office | Not disclosed | Not stated, apply early | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+| Synechron | Data Analyst, Financial Markets & GenAI (4+ years) | Mumbai, client location | Not disclosed | Not stated, apply early | [Apply](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mumbai---Client-Location/Data-Analyst---Financial-Markets--Data-Quality---Generative-AI_JR1046453-1) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs.pdf) |
+
 **13 Dec 2026 · India Tech Jobs, December Hiring: 54 tech openings at 43 companies (SDE, AI/ML, DevOps, QA, security, data; freshers to staff, 46 remote)**, every role with an Apply or Check page button: [Open PDF](2026-12-13_India_Tech_Jobs_December_Hiring.pdf)
 
 **11 Dec 2026 · India Data Analyst Hiring Tracker: 38 openings (internships, entry-level and experienced)**, every role with an Apply or Find role button: [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf)

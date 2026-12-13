@@ -28,6 +28,8 @@ Self-paced · Lifetime access
 
 ## Current openings
 
+**13 Dec 2026 · India Tech Jobs, December Hiring: 54 tech openings at 43 companies (SDE, AI/ML, DevOps, QA, security, data; freshers to staff, 46 remote)**, every role with an Apply or Check page button: [Open PDF](2026-12-13_India_Tech_Jobs_December_Hiring.pdf)
+
 **11 Dec 2026 · India Data Analyst Hiring Tracker: 38 openings (internships, entry-level and experienced)**, every role with an Apply or Find role button: [Open PDF](2026-12-11_India_Data_Analyst_Hiring_Tracker.pdf)
 
 | Company | Role | Location | Pay | Apply by | Guide |

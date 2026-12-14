@@ -30,7 +30,7 @@ Self-paced · Lifetime access
 
 ### December Sale is live! 🎉
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20Please%20share%20the%20details%20of%20the%20interview%20kits."><img src="december-sale-banner.png" alt="December Sale: interview kits for ₹99 each. Tap for details on WhatsApp" width="720"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20December%20Sale%20details."><img src="december-sale-kits-249.png" alt="December Sale: kits ₹99 each, any 3 at ₹199, all 4 at ₹249. Details on WhatsApp" width="720"></a>
 
 Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data Engineering
 
@@ -38,7 +38,7 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 *(AI & ML and Snowflake kits coming soon!)*
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20Please%20share%20the%20details%20of%20the%20interview%20kits."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20December%20Sale%20details."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
 
 </div>
 

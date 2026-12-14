@@ -46,6 +46,24 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 14 Dec 2026 · Deloitte is hiring: 5 data roles with direct apply links
+
+**[Open the Deloitte PDF](2026-12-14_Deloitte_Data_Jobs_Direct_Apply.pdf)** · Deloitte US – India Offices (USI) · Checked 14 December 2026
+
+Tap **Apply** to open the job on Deloitte's own careers site, then tap **Apply Now** there.
+
+| # | Company | Role | Location | Experience | Apply by | Apply |
+|---|---|---|---|---|---|---|
+| 1 | **Deloitte (USI)** | Services Specialist – Data Preparation and Reporting | Hyderabad | 3–4 years | Not stated | [**Apply**](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Services-Specialist-Data-Preparation-and-Reporting-Learning-Operations-Hyderabad/375890) |
+| 2 | **Deloitte (USI)** | Associate – Analytics and Insights | Hyderabad | 3–5 years | Not stated | [**Apply**](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Growth-Purpose-USI-Digital-L25-Associate-Analytics-and-Insights-Clients-Strategy-Growth-Hyderabad/360826) |
+| 3 | **Deloitte (USI)** | Data Analytics and Reporting – Specialist | Hyderabad / Gurgaon | 3+ years | Not stated | [**Apply**](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-ES-Global-Consulting-Services-Data-Analytics-and-Reporting-Specialist/352185) |
+| 4 | **Deloitte (USI)** | Enterprise Data Migration / ETL – Consultant | Bengaluru / Chennai / Hyderabad / Pune | 3–6 years | Not stated | [**Apply**](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Enterprise-Data-Migration-ETL-Consultant/370966) |
+| 5 | **Deloitte (USI)** | Specialist – Data Team – Data Scientist | Hyderabad | 3–5 years + GenAI | Not stated | [**Apply**](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-BM-C-L35-Specialist-Data-Team-Data-Scientist/373186) |
+
+> All five roles ask for 3+ years. Freshers: open [usijobs.deloitte.com](https://usijobs.deloitte.com/en_US/careersUSI) and use **Jobs › Entry level**. Never pay anyone for a job or an interview.
+
+---
+
 ### 14 Dec 2026 · India Data Analyst Jobs: 8 openings (3 remote, 5 office or hybrid)
 
 **[Open the full PDF with all 8 jobs](2026-12-14_India_Data_Analyst_Jobs.pdf)** · Checked 13–14 December 2026

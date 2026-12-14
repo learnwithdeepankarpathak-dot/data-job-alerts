@@ -36,7 +36,7 @@ Tap **Apply** to open the employer's own application page. Tap **Open PDF** for 
 
 | # | Company | Role | Location | Experience | Apply by | Apply | Company PDF |
 |---|---|---|---|---|---|---|---|
-| 1 | **Photon Interactive** | Data Analyst | Offshore | Remote (India) | 3+ years | 7 Feb 2027 | [**Apply**](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/data-analyst-offshore) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs/01_Photon_Interactive_Data_Analyst.pdf) |
+| 1 | **Photon Interactive** | Data Analyst (Offshore) | Remote (India) | 3+ years | 7 Feb 2027 | [**Apply**](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/data-analyst-offshore) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs/01_Photon_Interactive_Data_Analyst.pdf) |
 | 2 | **Motive** | Data Analyst II | Remote (APAC, India included) | 3–4+ years | 5 Jan 2027 | [**Apply**](https://jobicy.com/jobs/167731-data-analyst-ii) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs/02_Motive_Data_Analyst_II.pdf) |
 | 3 | **HighLevel** | Sr. GTM Insights Analyst | Remote (India) | 5+ years (senior) | Not stated | [**Apply**](https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs/03_HighLevel_Sr_GTM_Insights_Analyst.pdf) |
 | 4 | **American Express** | Analyst – Data Analytics | Gurugram, Haryana (Hybrid) | Bachelor's degree | **14 Dec 2026, 6:30 PM IST (closes today)** | [**Apply**](https://careers.americanexpress.com/en/sites/CX_1/job/26017097/?keyword=Data+Science&location=India&locationId=300000000228786&locationLevel=country&mode=location) | [Open PDF](2026-12-14_India_Data_Analyst_Jobs/04_American_Express_Analyst.pdf) |

@@ -30,15 +30,15 @@ Self-paced · Lifetime access
 
 ### December Sale is live! 🎉
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20I%20want%20to%20buy%20the%20interview%20kits.%20Please%20share%20the%20details."><img src="december-sale-banner.png" alt="December Sale: interview kits for ₹99 each. Tap to buy on WhatsApp" width="720"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20Please%20share%20the%20details%20of%20the%20interview%20kits."><img src="december-sale-banner.png" alt="December Sale: interview kits for ₹99 each. Tap for details on WhatsApp" width="720"></a>
 
 Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data Engineering
 
-**Combo deals:** Any 3 for **₹199** · Any 4 for **₹249**
+**Combo deals:** Buy any 3 at **₹199** · All 4 at **₹249**
 
 *(AI & ML and Snowflake kits coming soon!)*
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20I%20want%20to%20buy%20the%20interview%20kits.%20Please%20share%20the%20details."><img src="https://img.shields.io/badge/Buy%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Buy on WhatsApp" height="44"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20saw%20the%20December%20Sale%20on%20GitHub.%20Please%20share%20the%20details%20of%20the%20interview%20kits."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
 
 </div>
 

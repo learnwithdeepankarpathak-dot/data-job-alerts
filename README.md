@@ -46,6 +46,25 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 15 Dec 2026 · India Data Analytics Jobs, Remote + On-site: 8 openings (3 remote for freshers, 5 on-site)
+
+**[Open the full PDF with all 8 jobs](2026-12-15_India_Data_Analytics_Jobs_Remote_Onsite.pdf)** · Checked 15 December 2026
+
+| # | Company | Role | Location | Experience | Salary | Apply by | Apply |
+|---|---|---|---|---|---|---|---|
+| 1 | **Polluxa** | Data Analyst | Anywhere in India · Remote | Fresher, graduate | ₹20k–30k / month | 14 Jan 2027 | [**Apply**](https://thejobrole.com/jobs/data-analyst-polluxa) |
+| 2 | **Dexterz Technology** | Data Analyst Intern (3 months) | India · Remote | Freshers / students, up to 1 yr | Not disclosed | Not stated, apply early | [**Apply**](https://getfirsthire.com/jobs/data-analyst-intern-dexterz-technology-98537b4c524c0f5edee431a2fe2589dee90f974a39ca932d0d075b5682aeef68) |
+| 3 | **Tech Cloud Group** | Data Analyst | Anywhere in India · Remote | 0–2 years | ₹25k–45k / month | 4 Jan 2027 | [**Apply**](https://thejobrole.com/jobs/data-analyst-tech-cloud-group) |
+| 4 | **IICA (Govt. institute)** | Consultant – Data Analyst (CIB) | India (see circular) | As per circular | ₹40k–50k / month | **15 Dec 2026 (closes today)** | [**Apply**](https://forms.gle/iNzmdV2y4jv6cVBw6) |
+| 5 | **Labcorp** | Associate Data Analyst | Bengaluru · Office | 1+ year | Not disclosed | Not stated, apply early | [**Apply**](https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Associate-Data-Analyst_2643075) |
+| 6 | **EY** | Data Analyst – Data Modelling and BI | Bengaluru · Office | Mid-level | Not disclosed | Not stated, apply early | [**Apply**](https://careers.ey.com/ey/job/Bengaluru-Data-Analyst-Data-Modelling-and-BI-KA-560048/1402869133/) |
+| 7 | **Synechron** | Data Analyst – Financial Markets, Data Quality & GenAI | Mumbai · Office | 4+ years | Not disclosed | Not stated, apply early | [**Apply**](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mumbai---Client-Location/Data-Analyst---Financial-Markets--Data-Quality---Generative-AI_JR1046453-1) |
+| 8 | **EY** | Platform Infrastructure Data Analyst | Kochi · Office | 5+ years | Not disclosed | Not stated, apply early | [**Apply**](https://careers.ey.com/ey/job/Kochi-Platform-Infrastructure-Data-Analyst-KL-682313/1447576333/) |
+
+> IICA closes today (15 Dec), so apply there first. The 3 remote roles are on job boards: verify the employer before sharing documents. Never pay anyone for a job or an interview.
+
+---
+
 ### 14 Dec 2026 · Deloitte is hiring: 5 data roles with direct apply links
 
 **[Open the Deloitte PDF](2026-12-14_Deloitte_Data_Jobs_Direct_Apply.pdf)** · Deloitte US – India Offices (USI) · Checked 14 December 2026

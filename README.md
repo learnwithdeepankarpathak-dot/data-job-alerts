@@ -46,6 +46,18 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 16 Dec 2026 · Flipkart Work From Home: Customer Support Executive (Calling / Chat)
+
+**[Open the how-to-apply PDF](2026-12-16_Flipkart_Work_From_Home_Customer_Support_How_to_Apply.pdf)** · Checked 16 December 2026
+
+| Company | Role | Location | Experience | Apply by | Apply |
+|---|---|---|---|---|---|
+| **Flipkart** (listed by CareerBani) | Customer Support Executive (Calling / Chat) | Work from home · Anywhere in India | Freshers and experienced · 12th pass or any graduate | 29 Dec 2026 (apply early) | [**Apply**](https://jobs.jkseva.in/job/flipkart-callingchat-process-work-from-home-jobs-for-femalewomenlatest/265) |
+
+> Applying needs a free account on jobs.jkseva.in, and you need your own laptop, 30+ Mbps internet and power backup. The PDF has the full step-by-step process. This listing is on a job portal, not Flipkart's own site, so verify before sharing documents. Never pay anyone for a job or an interview.
+
+---
+
 ### 15 Dec 2026 · India Data Analytics Jobs, Remote + On-site: 8 openings (3 remote for freshers, 5 on-site)
 
 **[Open the full PDF with all 8 jobs](2026-12-15_India_Data_Analytics_Jobs_Remote_Onsite.pdf)** · Checked 15 December 2026

@@ -46,6 +46,18 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 16 Dec 2026 · Wipro is hiring: Associate Analyst, Hyderabad (client support role)
+
+**[Open the Wipro PDF with apply steps](2026-12-16_Wipro_Associate_Analyst_Hiring.pdf)** · Checked 16 December 2026
+
+| # | Company | Role | Location | Type | Salary | Apply by | Apply |
+|---|---|---|---|---|---|---|---|
+| 1 | **Wipro** | Associate Analyst (Job ID 225088) | Hyderabad, Telangana | Client technical support, phone + email · Retail Banking must-have | Not disclosed | Not stated, apply early | [**Apply**](https://careers.wipro.com/job/Associate-Analyst/225088-en_US) |
+
+> This is a customer and technical support role, not a data analyst job. Apply only on careers.wipro.com. Nobody can send you a "direct test link", and Wipro never charges candidates.
+
+---
+
 ### 16 Dec 2026 · Flipkart Work From Home: Customer Support Executive (Calling / Chat)
 
 **[Open the how-to-apply PDF](2026-12-16_Flipkart_Work_From_Home_Customer_Support_How_to_Apply.pdf)** · Checked 16 December 2026

@@ -46,6 +46,20 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 17 Dec 2026 · Deloitte mass hiring: 3 open roles (full-time + internship)
+
+**[Open the Deloitte PDF with all 3 roles and apply steps](2026-12-17_Deloitte_Mass_Hiring_3_Roles.pdf)** · Checked 17 December 2026
+
+| # | Company | Role | Location | Type | Experience | Apply by | Apply |
+|---|---|---|---|---|---|---|---|
+| 1 | **Deloitte India** | Business Analyst – AI & Data (RPA) | Gurugram, Haryana | Full-time (Analyst) | 0–2 years · B.Tech / MBA | Not stated, apply early | [**Apply**](https://southasiacareers.deloitte.com/job/Gurugram-Analyst-Business-Analysis-Gurugram-Artificial-Intelligence-&-Data-Robotics-Process-Automatio/62350944/) |
+| 2 | **Deloitte India** | ITSM Analyst – Incident & Problem Management | Bengaluru, Karnataka | Full-time (Analyst) | 0–2 years (page also lists 4–5 years) | Not stated, apply early | [**Apply**](https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-ITSM-Bengaluru-Technology-Strategy-&-Transformation/61600544/) |
+| 3 | **Deloitte India** | Intern – Growth Office (Marketing) | Mumbai, Maharashtra | Internship | Students / freshers | Not stated, apply early | [**Apply**](https://southasiacareers.deloitte.com/job/Mumbai-Intern-Mumbai-Growth-Office/62395644/) |
+
+> All 3 links open Deloitte's own careers site. Stipend and salary are not published there. Never pay anyone for a job or an interview.
+
+---
+
 ### 16 Dec 2026 · Wipro is hiring: Associate Analyst, Hyderabad (client support role)
 
 **[Open the Wipro PDF with apply steps](2026-12-16_Wipro_Associate_Analyst_Hiring.pdf)** · Checked 16 December 2026

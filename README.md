@@ -28,23 +28,58 @@ Self-paced · Lifetime access
 
 <div align="center">
 
-### December Sale is live! 🎉
+### Christmas Sale is live! 🎄
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20December%20Sale%20details."><img src="december-sale-kits-249.png" alt="December Sale: kits ₹99 each, any 3 at ₹199, all 4 at ₹249. Details on WhatsApp" width="720"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20Christmas%20Sale%20details."><img src="christmas-sale-kits.png" alt="Christmas Sale: interview kits ₹99 each, any 3 for ₹199, any 4 for ₹249. Details on WhatsApp" width="720"></a>
 
-Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data Engineering
+Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML (new)
 
-**Combo deals:** Buy any 3 at **₹199** · All 4 at **₹249**
+**Combo deals:** Any 3 for **₹199** · Any 4 for **₹249**
 
-*(AI & ML and Snowflake kits coming soon!)*
-
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20December%20Sale%20details."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20Christmas%20Sale%20details."><img src="https://img.shields.io/badge/Details%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Details on WhatsApp" height="44"></a>
 
 </div>
 
 ---
 
 ## Current openings
+
+### 18 Dec 2026 · India Data Analyst Hiring Update: 10 high-priority roles
+
+**[Open the full PDF with all 10 jobs](2026-12-18_India_Data_Analyst_Hiring_Update.pdf)** · Latest roles spotted on 16–18 December 2026
+
+Snapshot on 18 Dec: 352 Data Analyst openings listed across 231 companies, including 14 fresher (0–1 yr) roles and 39 remote roles. Below are 10 roles at established employers: Amazon, JPMorgan Chase, Bosch, Nielsen, Amadeus, Citi, Global Payments, Equifax, Cisco and OLIVER+.
+
+Tap **Apply** to open the application or listing page. Tap **Open PDF** for that company's one-page job details.
+
+| # | Company | Role | Location | Experience | Posted | Apply | Company PDF |
+|---|---|---|---|---|---|---|---|
+| 1 | **Amazon India** | Business Intelligence Engineer, IES AST – Shopping & Marketing | Bengaluru, Karnataka | Check listing | 17 Dec 2026 | [**Apply**](https://www.amazon.jobs/en/search?base_query=data%20analyst&country%5B%5D=IND) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/01_Amazon_India_Business_Intelligence_Engineer_IES_AST.pdf) |
+| 2 | **JPMorgan Chase** | Reference Data Analyst | Bengaluru, Karnataka | Not stated | 17 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/reference-data-analyst-jpmorgan-chase-bengaluru-6201fec0) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/02_JPMorgan_Chase_Reference_Data_Analyst.pdf) |
+| 3 | **Bosch** | Senior Data Analyst / Business Analyst – Power BI & Power Platform | Bengaluru, Karnataka | Senior | 17 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/senior-data-analyst-business-analyst-power-bi-and-bosch-automotive-electronics-bengaluru-deef0209) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/03_Bosch_Senior_Data_Analyst_Business_Analyst.pdf) |
+| 4 | **Nielsen** | Senior Data Analyst I | Bengaluru, Karnataka | Senior | 17 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/senior-data-analyst-i-nielsen-bengaluru-4ba6f158) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/04_Nielsen_Senior_Data_Analyst_I.pdf) |
+| 5 | **Amadeus** | Data Analyst 3 | Bengaluru, Karnataka | Senior | 17 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/data-analyst-3-amadeus-bengaluru-19c9bfc9) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/05_Amadeus_Data_Analyst_3.pdf) |
+| 6 | **Citi** | Data Analyst – SAS and SQL | Bengaluru, Karnataka | 2+ years | 17 Dec 2026 | [**Apply**](https://citi.wd5.myworkdayjobs.com/2/job/Bangaluru-Karnataka-India/Data-Analyst---SAS-and-SQL_261012045) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/06_Citi_Data_Analyst_SAS_SQL.pdf) |
+| 7 | **Global Payments** | Senior Data Analyst (CX) | Pune, Maharashtra | 5+ years | 17 Dec 2026 | [**Apply**](https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Data-Analyst--CX-_R0078294) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/07_Global_Payments_Senior_Data_Analyst_CX.pdf) |
+| 8 | **Equifax** | Associate – Data Analyst | Mumbai, Maharashtra | Junior | 16 Dec 2026 | [**Apply**](https://equifax.wd5.myworkdayjobs.com/external/job/IND-Mumbai-Equifax-Credit-Information-Services/Associate---Data-Analyst_J00180859) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/08_Equifax_Associate_Data_Analyst.pdf) |
+| 9 | **Cisco** | Data Analyst | Bengaluru / Hyderabad | 2+ years | 16 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/role/data-analyst) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/09_Cisco_Data_Analyst.pdf) |
+| 10 | **OLIVER+ / Brandtech+** | Senior Data Analyst | Mumbai (remote for now) | Senior | 17 Dec 2026 | [**Apply**](https://www.nextknock.in/jobs/senior-data-analyst-oliver-mumbai-52002323) | [Open PDF](2026-12-18_India_Data_Analyst_Hiring_Update/10_OLIVER_Brandtech_Senior_Data_Analyst.pdf) |
+
+> No employer published a closing date or salary for these roles, so apply soon. Freshers: Equifax is the junior role in this list. Never pay anyone for a job or an interview.
+
+<div align="center">
+
+**Give me 30 days and I will take you from Zero to a Job-Ready Data Analyst**
+
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20want%20to%20learn%20Data%20Analytics%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge."><img src="challenge-banner.png" alt="Start the 30-Day Data Analyst Challenge" width="560"></a>
+
+**[Start the conversation on WhatsApp ›](https://wa.me/919079622142?text=Hi%20Deepankar%2C%20I%20want%20to%20learn%20Data%20Analytics%20in%2030%20days.%20Please%20share%20the%20details%20of%20the%2030-day%20challenge.)**
+
+SQL Server + Power BI from scratch · Real resume projects · Interview prep
+
+</div>
+
+---
 
 ### 18 Dec 2026 · Visa is hiring: 4 early-career engineer roles in Bengaluru
 

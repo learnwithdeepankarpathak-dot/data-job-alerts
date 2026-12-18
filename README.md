@@ -30,9 +30,9 @@ Self-paced · Lifetime access
 
 ### Christmas Sale is live! 🎄
 
-<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20Christmas%20Sale%20details."><img src="christmas-sale-kits.png" alt="Christmas Sale: interview kits ₹99 each, any 3 for ₹199, any 4 for ₹249. Details on WhatsApp" width="720"></a>
+<a href="https://wa.me/919079622142?text=Hi%20Deepankar%2C%20please%20share%20the%20Christmas%20Sale%20details."><img src="christmas-sale-interview-kits.png" alt="Christmas Sale: interview kits ₹99 each, any 3 for ₹199, any 4 for ₹249. Details on WhatsApp" width="720"></a>
 
-Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML (new)
+Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data Engineering · Data Modelling · AI & ML
 
 **Combo deals:** Any 3 for **₹199** · Any 4 for **₹249**
 

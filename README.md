@@ -46,6 +46,21 @@ Grab our interview kits for **₹99 each**: SQL · Power BI · Python · Data En
 
 ## Current openings
 
+### 18 Dec 2026 · Visa is hiring: 4 early-career engineer roles in Bengaluru
+
+**[Open the Visa PDF with all 4 roles, pay breakdown and apply steps](2026-12-18_Visa_Bengaluru_Engineer_Roles.pdf)** · Checked 18 December 2026
+
+| # | Company | Role | Location | Type | Experience | Apply by | Apply |
+|---|---|---|---|---|---|---|---|
+| 1 | **Visa** | Data Engineer (Job ID REF090671W) | Bengaluru, Karnataka | Full-time, hybrid (3 days office) | 6 months – 2 years · Java / Python / Go, Kafka, Flink, Hadoop | Not stated, apply early | [**Apply**](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W) |
+| 2 | **Visa** | Data Engineer, Data Platform (Job ID REF091478W) | Bengaluru, Karnataka | Full-time, hybrid (3 days office) | 6 months – 2 years | Not stated, apply early | [**Apply**](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer_REF091478W) |
+| 3 | **Visa** | Data Engineer (Job ID REF087958W) | Bengaluru, Karnataka | Full-time, hybrid (3 days office) | 1 – 2 years · Java / Python / Go, Kafka, Flink, Hadoop | Not stated, apply early | [**Apply**](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W) |
+| 4 | **Visa** | SW Engineer, Full Stack + GenAI (Job ID REF090566W) | Bengaluru, Karnataka | Full-time, hybrid (3 days office) | 1 – 2 years · Java / Spring Boot, Angular / React, GenAI | Not stated, apply early | [**Apply**](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W) |
+
+> All 4 links open Visa's own careers site. Visa does not publish salary on these pages; offers shared online put early-career CTC at about ₹25 LPA (details and sources in the PDF). Never pay anyone for a job or an interview.
+
+---
+
 ### 17 Dec 2026 · Deloitte mass hiring: 3 open roles (full-time + internship)
 
 **[Open the Deloitte PDF with all 3 roles and apply steps](2026-12-17_Deloitte_Mass_Hiring_3_Roles.pdf)** · Checked 17 December 2026

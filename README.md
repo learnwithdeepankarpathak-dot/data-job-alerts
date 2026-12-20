@@ -44,6 +44,16 @@ Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data En
 
 ## Current openings
 
+### 20 Dec 2026 · Deloitte is hiring: Business Analyst, Gurugram (0–2 years, freshers can apply)
+
+**[Open the Deloitte PDF with apply steps](2026-12-20_Deloitte_Business_Analyst_Gurugram.pdf)** · Checked 20 December 2026
+
+| # | Company | Role | Location | Experience | Posted | Apply by | Apply |
+|---|---|---|---|---|---|---|---|
+| 1 | **Deloitte India** | Analyst, Business Analysis (Business Analyst) · AI & Data, Robotics Process Automation | Gurugram, Haryana | 0–2 years · B.Tech / MBA | 15 Dec 2026 | Not stated, apply early | [**Apply**](https://southasiacareers.deloitte.com/job/Gurugram-Analyst-Business-Analysis-Gurugram-Artificial-Intelligence-&-Data-Robotics-Process-Automatio/62350944/) |
+
+> Skills asked: Jira, Confluence and Excel, with Power BI / Tableau a plus. Apply only on Deloitte's official careers site. Deloitte never charges candidates.
+
 ### 18 Dec 2026 · India Data Analyst Hiring Update: 10 high-priority roles
 
 **[Open the full PDF with all 10 jobs](2026-12-18_India_Data_Analyst_Hiring_Update.pdf)** · Latest roles spotted on 16–18 December 2026

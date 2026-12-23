@@ -44,6 +44,21 @@ Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data En
 
 ## Current openings
 
+### 23 Dec 2026 · India Data Analyst Job Updates: 6 openings for interns, freshers and experienced
+
+**[Open the full PDF with all 6 jobs and apply steps](2026-12-23_India_Data_Analyst_Job_Updates.pdf)** · Checked 23 December 2026
+
+| # | Company | Role | Location | Experience | Status | Apply |
+|---|---|---|---|---|---|---|
+| 1 | **RZR** | Associate Analyst | Bengaluru · In office | 0–1 year, freshers can try | Open on 23 Dec | [**Apply**](https://job-boards.greenhouse.io/rzr/jobs/4383242009) |
+| 2 | **Forma.ai** | Analytics Engineer Intern | Pune · Hybrid | Students / recent graduates | Open on 23 Dec | [**Apply**](https://job-boards.greenhouse.io/formaaiinc3/jobs/4235664005) |
+| 3 | **Binance** | Data Analyst (internship) | Hong Kong / Asia · Remote | Current students | Open on 10 Dec, check first | [**Apply**](https://jobs.lever.co/binance/c4246256-8696-433b-a1fe-0e569aba9d52) |
+| 4 | **AECOM** | Data Analyst | Ahmedabad, Gujarat · On-site | Experienced, years not stated | Open on 23 Dec | [**Apply**](https://jobs.smartrecruiters.com/aecom2/744000168266219-data-analyst) |
+| 5 | **RZR** | Analyst | Bengaluru · In office | 1–3.5 years | Open on 23 Dec | [**Apply**](https://job-boards.greenhouse.io/rzr/jobs/4355581009) |
+| 6 | **AiDASH** | Business Analyst, Customer Success | Gurugram, Haryana · Hybrid | 1–3 years, tier-1 college asked | Open on 23 Dec | [**Apply**](https://job-boards.greenhouse.io/aidashinc/jobs/4392561009) |
+
+> No company has published a last date or salary for these roles, so apply early. The PDF has eligibility, public pay estimates where available, and how to apply for each job. Never pay anyone for a job or an interview.
+
 ### 20 Dec 2026 · Deloitte is hiring: Business Analyst, Gurugram (0–2 years, freshers can apply)
 
 **[Open the Deloitte PDF with apply steps](2026-12-20_Deloitte_Business_Analyst_Gurugram.pdf)** · Checked 20 December 2026

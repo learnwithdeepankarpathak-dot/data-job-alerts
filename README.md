@@ -44,6 +44,12 @@ Interview kits for **₹99 each**: SQL · Power BI · Python · Excel · Data En
 
 ## Current openings
 
+### 26 Dec 2026 · India Data Job Count, job description checklist and resume prompt
+
+**[Open the PDF](2026-12-26_India_Data_Job_Count_December_2026.pdf)** · 3,942 data science and ML jobs open in India (GullyHire, 25 December 2026), a checklist for coding background, data analyst and data engineer roles, and a prompt to compare your resume with the job description.
+
+---
+
 ### 23 Dec 2026 · India Data Analyst Job Updates: 6 openings for interns, freshers and experienced
 
 **[Open the full PDF with all 6 jobs and apply steps](2026-12-23_India_Data_Analyst_Job_Updates.pdf)** · Checked 23 December 2026
